@@ -35,7 +35,9 @@ I am most interested in how systems are structured and who should have access to
 
 This year I am deliberately building a security profile alongside the cloud work:
 
-- **TEK5520 Cybersecurity in industrial systems** (autumn 2026, completed): a WannaCry analysis and a risk assessment of a floating LNG facility using IEC 62443 zones and conduits.
+- **TEK5520 Cybersecurity in industrial systems** (Autumn 2026)
+- **IN5020 Distributed Systems** (Autumn 2026)
+- **IN5700 Fog and Cloud Computing** (Autumn 2026)
 - **IN4180 Cyber operations** (spring 2027): monitoring, detection and incident response. Paired with SC-200 and the detection rules in hybrid-edge-platform.
 - **IN5080 Security and risk management** (spring 2027): threat and risk assessment, which I will apply to the platform.
 - **IN5031 Protocols and AI for the future Internet** (spring 2027): network quality of service and degraded links, which supports the thesis experiments.
