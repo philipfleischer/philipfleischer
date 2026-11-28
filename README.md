@@ -2,7 +2,7 @@
 
 Master's student in Informatics (Programming and System Architecture) at the University of Oslo. I am building a career in **infrastructure, cloud and security**, and I learn best by building systems and explaining why they are designed the way they are.
 
-I am most interested in how systems are structured and who should have access to what: identity, trust, and the trade-offs between security, performance and reliability, especially across the edge, fog and cloud. I use AI tools to look things up, get feedback on design decisions and review text, but I write the code and configuration myself and I make sure I can explain everything I deliver.
+I am most interested in how systems are structured and who should have access to what: identity, trust, and the trade-offs between security, performance and reliability, especially across the edge, fog and cloud.
 
 ---
 
